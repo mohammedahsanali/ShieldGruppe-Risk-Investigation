@@ -1,0 +1,16 @@
+# Power BI
+*.pbix
+
+# Python
+__pycache__/
+*.pyc
+
+# VS Code
+.vscode/
+
+# Excel temporary files
+~$*.xlsx
+
+# OS files
+Thumbs.db
+.DS_Store
